@@ -1,0 +1,12 @@
+# SSL certificates and private keys
+certbot/
+
+# Environment variables and secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+#  other stuff
+*.txt
